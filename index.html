@@ -1,86 +1,149 @@
 <!doctype html>
-<html lang="en">
+<html lang="tr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Meniz Studio</title>
-<meta name="description" content="Meniz Studio makes colorful cartoon games for mobile. Our first game: Haggle Motors, a car dealer haggling simulator.">
-<link rel="icon" type="image/png" href="/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --ink: #1d1b26;
-    --paper: #fff6e6;
-    --sun-1: #ff8a3d;
-    --sun-2: #ffb347;
-    --sun-3: #ffd36b;
-    --accent: #b5461f;
-    --muted: #6b6575;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: "Baloo 2", system-ui, sans-serif;
-    color: var(--ink);
-    background: linear-gradient(180deg, var(--sun-1) 0%, var(--sun-2) 45%, var(--sun-3) 100%) fixed;
-    min-height: 100vh;
-  }
-  main { max-width: 960px; margin: 0 auto; padding: 32px 16px 48px; }
-  header { display: flex; align-items: center; gap: 16px; }
-  header img { width: 72px; height: 72px; }
-  header h1 { margin: 0; font-size: 2rem; font-weight: 800; letter-spacing: 0.5px; }
-  .tagline { margin: 0; color: var(--ink); opacity: 0.8; font-weight: 600; }
-  .card {
-    margin-top: 32px;
-    background: var(--paper);
-    border: 5px solid var(--ink);
-    border-radius: 28px;
-    box-shadow: 8px 10px 0 rgba(29, 27, 38, 0.35);
-    padding: 28px 24px 24px;
-    text-align: center;
-  }
-  .card img.logo { width: min(560px, 100%); height: auto; }
-  .card h2 { margin: 8px 0 4px; font-size: 1.5rem; }
-  .card p { margin: 8px auto; max-width: 640px; font-size: 1.1rem; line-height: 1.5; }
-  .soon {
-    display: inline-block; margin-top: 16px; padding: 10px 22px;
-    background: #3fbf5f; color: #fff; border: 4px solid var(--ink); border-radius: 999px;
-    font-weight: 800; font-size: 1.1rem; text-decoration: none;
-  }
-  .tr { color: var(--muted); }
-  footer { margin-top: 32px; text-align: center; font-weight: 600; }
-  footer a { color: var(--ink); }
-  @media (max-width: 480px) {
-    header h1 { font-size: 1.6rem; }
-    .card { padding: 20px 14px; border-radius: 22px; }
-  }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-en="Meniz Studio | Independent Game Studio">Meniz Studio | Bağımsız Oyun Stüdyosu</title>
+  <meta name="description" content="Meniz Studio’nun oyunlarını keşfet: Haggle Motors, Kör Koşu ve Soygun.">
+  <meta name="theme-color" content="#14162B">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Meniz Studio">
+  <meta property="og:description" content="Meniz Studio’nun oyunlarını keşfet: Haggle Motors, Kör Koşu ve Soygun.">
+  <meta property="og:url" content="https://menizstudio.com/">
+  <meta property="og:image" content="https://menizstudio.com/img/brand/social.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://menizstudio.com/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="512x512">
+  <link rel="apple-touch-icon" href="/img/brand/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="/site.css">
+  <script src="/site.js" defer></script>
 </head>
-<body>
-<main>
-  <header>
-    <img src="/img/meniz.png" alt="Meniz Studio monogram">
-    <div>
-      <h1>Meniz Studio</h1>
-      <p class="tagline">Colorful cartoon games for mobile</p>
+<body id="top">
+  <a class="skip-link" href="#main" data-en="Skip to content">İçeriğe geç</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Meniz Studio ana sayfa" data-en-label="Meniz Studio home">
+        <img src="/img/brand/wordmark.svg" alt="" width="2057" height="723">
+      </a>
+      <nav class="primary-nav" aria-label="Ana menü" data-en-label="Main navigation">
+        <a href="#oyunlar" data-en="Games">Oyunlar</a>
+        <a href="#studyo" data-en="Studio">Stüdyo</a>
+        <a href="#iletisim" data-en="Contact">İletişim</a>
+      </nav>
+      <div class="language" aria-label="Dil seçimi" data-en-label="Language selection" role="group" hidden>
+        <button type="button" lang="tr" aria-label="Türkçe" aria-pressed="true" data-language="tr">TR</button>
+        <button type="button" lang="en" aria-label="English" aria-pressed="false" data-language="en">EN</button>
+      </div>
     </div>
   </header>
 
-  <section class="card">
-    <img class="logo" src="/img/haggle-motors.webp" alt="Haggle Motors logo">
-    <h2>Haggle Motors: Car Dealer Sim</h2>
-    <p>Run your own used-car dealership. Read your customers' faces, haggle hard, inspect every car with a paint gauge, fix it up and flip it for profit. Collect 256 original cars and grow from a back-street lot to the luxury boulevard.</p>
-    <p class="tr">Kendi ikinci el araba galerini işlet: müşterinin yüzünden oku, pazarlık yap, arabayı muayene et, tamir et ve kârla sat.</p>
-    <!-- Yayından sonra: href="https://play.google.com/store/apps/details?id=com.menizstudio.hagglemotors" ve yazı "Get it on Google Play" -->
-    <span class="soon">Coming soon to Google Play</span>
-  </section>
+  <main id="main">
+    <section class="spotlight" aria-labelledby="spotlight-title">
+      <picture class="spotlight-art">
+        <source media="(max-width: 660px)" srcset="/img/games/haggle-hero-mobile.webp">
+        <img src="/img/games/haggle-hero.webp" width="1536" height="1024" alt="" fetchpriority="high">
+      </picture>
+      <div class="container spotlight-inner">
+        <div class="spotlight-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span><span data-en="Coming soon to Google Play">Yakında Google Play’de</span></p>
+          <h1 id="spotlight-title"><img src="/img/haggle-motors.webp" alt="Haggle Motors" width="900" height="360"></h1>
+          <p class="spotlight-description" data-en="Haggle with customers, inspect used cars and flip them for a profit. Grow your dealership one deal at a time.">Müşterilerle pazarlık et, ikinci el arabaları incele ve kârla sat. Küçük galerini adım adım büyüt.</p>
+          <div class="spotlight-actions">
+            <a class="button button-coral" href="/oyunlar/haggle-motors/"><span data-en="Explore the game">Oyunu keşfet</span><span class="arrow arrow-right" aria-hidden="true"></span></a>
+            <a class="button button-outline" href="/oyunlar/haggle-motors/#pazarlik" data-en="Try a deal">Pazarlığı dene</a>
+          </div>
+        </div>
+        <a class="spotlight-index" href="#oyunlar">
+          <span data-en="All games">Tüm oyunlar</span><span class="arrow arrow-down" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
 
-  <footer>
-    <a href="/privacy/">Privacy Policy</a> ·
-    <a href="mailto:contact@menizstudio.com">contact@menizstudio.com</a>
+    <section class="games-section" id="oyunlar" aria-labelledby="games-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="games-title" data-en="Our games">Oyunlarımız</h2>
+        </div>
+        <div class="game-grid">
+          <a class="game-card" href="/oyunlar/haggle-motors/">
+            <div class="card-art card-haggle">
+              <img src="/img/games/haggle-11-negotiation-tr.webp" data-en-src="/img/games/haggle-11-negotiation-en.webp" alt="" width="1280" height="720" loading="lazy">
+              <span class="card-status"><span class="status-dot" aria-hidden="true"></span><span data-en="Coming soon">Yakında</span></span>
+            </div>
+            <div class="card-copy">
+              <div>
+                <p data-en="Used-car dealership sim">İkinci el araba alım satımı</p>
+                <h3>Haggle Motors</h3>
+              </div>
+              <span class="card-arrow" aria-hidden="true"><span class="arrow arrow-right"></span></span>
+            </div>
+          </a>
+          <a class="game-card" href="/oyunlar/kor-kosu/">
+            <div class="card-art card-run">
+              <img src="/img/games/kor-kosu-cover.webp" alt="" width="1280" height="800" loading="lazy">
+              <span class="card-status"><span class="status-dot" aria-hidden="true"></span><span data-en="In development">Geliştiriliyor</span></span>
+            </div>
+            <div class="card-copy">
+              <div>
+                <p data-en="One-touch runner in the dark">Karanlıkta tek parmakla koşu</p>
+                <h3>Kör Koşu</h3>
+              </div>
+              <span class="card-arrow" aria-hidden="true"><span class="arrow arrow-right"></span></span>
+            </div>
+          </a>
+          <a class="game-card" href="/oyunlar/soygun/">
+            <div class="card-art card-heist">
+              <img src="/img/games/soygun-cover.webp" alt="" width="1440" height="810" loading="lazy">
+              <span class="card-status"><span class="status-dot" aria-hidden="true"></span><span data-en="In development">Geliştiriliyor</span></span>
+            </div>
+            <div class="card-copy">
+              <div>
+                <p data-en="Top-down pixel-art heists">Tepeden bakışlı soygun oyunu</p>
+                <h3 data-en="Heist">Soygun</h3>
+              </div>
+              <span class="card-arrow" aria-hidden="true"><span class="arrow arrow-right"></span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="studio" id="studyo" aria-labelledby="studio-title">
+      <div class="container studio-inner">
+        <div class="studio-copy">
+          <p class="eyebrow" data-en="The studio">Stüdyo</p>
+          <h2 id="studio-title" data-en="We’re Meniz Studio.">Biz Meniz Studio’yuz.</h2>
+          <p class="studio-description" data-en="We’re an independent game studio. We build our games around a simple idea worth exploring, from a used-car lot to a race in the dark.">Bağımsız bir oyun stüdyosuyuz. Her oyunu keşfetmeye değer bir fikir etrafında kuruyoruz. Bazen bu bir ikinci el araba galerisi, bazen de karanlıkta bir yarış.</p>
+          <a class="text-link" href="#iletisim"><span data-en="Get in touch">Bize ulaş</span><span class="arrow arrow-right" aria-hidden="true"></span></a>
+        </div>
+        <div class="studio-mark" aria-hidden="true">
+          <img src="/img/brand/symbol.svg" width="921" height="602" alt="" loading="lazy">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="iletisim" class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="brand" href="/" aria-label="Meniz Studio ana sayfa" data-en-label="Meniz Studio home">
+          <img src="/img/brand/wordmark.svg" alt="" width="2057" height="723" loading="lazy">
+        </a>
+        <div class="footer-contact">
+          <p data-en="Contact">İletişim</p>
+          <a href="mailto:contact@menizstudio.com">contact@menizstudio.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© Meniz Studio</p>
+        <a href="/privacy/" data-en="Privacy Policy">Gizlilik Politikası</a>
+        <a class="back-top" href="#top"><span data-en="Back to top">Başa dön</span><span class="arrow arrow-up" aria-hidden="true"></span></a>
+      </div>
+    </div>
   </footer>
-</main>
 </body>
 </html>
